@@ -1,0 +1,154 @@
+uuid:01a26439-5c3f-725b-b411-4a13f5f9b251
+generator:MegaMek Suite 0.51.01.16 on 2026-12-11
+chassis:Ebirah
+model:Ebh-00
+
+Config:Biped
+techbase:Mixed (IS Chassis)
+era:3145
+rules level:4
+
+
+mass:200
+engine:400 XL (Clan) Engine
+structure:IS Endo Steel
+myomer:Standard
+cockpit:Superheavy Cockpit
+gyro:Superheavy Gyro
+
+heat sinks:23 Clan Double
+walk mp:2
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:66
+RA armor:66
+LT armor:63
+RT armor:63
+CT armor:90
+HD armor:12
+LL armor:84
+RL armor:84
+RTL armor:21
+RTR armor:21
+RTC armor:30
+
+Weapons:6
+'Mech Mortar 8, Left Torso
+'Mech Mortar 8, Left Torso
+'Mech Mortar 8, Right Torso
+'Mech Mortar 8, Right Torso
+Rotary AC/5, Center Torso
+ER Large Laser, Center Torso
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+ISClaw
+ISClaw
+ISClaw
+ISClaw
+ISClaw
+ISClaw
+ISClaw
+IS Endo Steel
+IS Endo Steel
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+Lower Arm Actuator
+IS Lance
+IS Lance
+IS Lance
+IS Lance
+IS Lance
+IS Endo Steel
+IS Endo Steel
+IS Endo Steel
+CLDoubleHeatSink
+
+Left Torso:
+Fusion Engine
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Ammo SC Mortar-8
+IS Ammo SC Mortar-8
+CLDoubleHeatSink
+IS Ammo SC Mortar-8
+CLDoubleHeatSink
+
+Right Torso:
+Fusion Engine
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Mech Mortar-8
+IS Ammo SC Mortar-8
+IS Ammo SC Mortar-8
+CLTargeting Computer
+CLTargeting Computer
+CLDoubleHeatSink
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+CLRotaryAC5
+CLRotaryAC5
+CLRotaryAC5
+CLRotaryAC5
+CLERLargeLaser
+ISRotaryAC5 Ammo
+ISRotaryAC5 Ammo
+
+Head:
+Life Support
+Sensors
+Cockpit
+IS Endo Steel
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+CLDoubleHeatSink
+CLDoubleHeatSink
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+IS Endo Steel
+CLDoubleHeatSink
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
